@@ -1,0 +1,12 @@
+<idea-plugin>
+  <id>local.shortcutSheet</id>
+  <name>Shortcut Sheet</name>
+  <vendor>Local</vendor>
+  <version>1.0</version>
+  <idea-version since-build="263.8311" until-build="263.*"/>
+  <depends>com.intellij.modules.platform</depends>
+  <description>Shows shortcuts from the active keymap when all editor tabs are closed. Turn off Show Air prompt on empty screen under AI → Air → Chat.</description>
+  <extensions defaultExtensionNs="com.intellij">
+    <editorEmptyStateComponentProvider implementation="shortcuts.ShortcutSheet" order="first"/>
+  </extensions>
+</idea-plugin>
