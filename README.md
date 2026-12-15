@@ -1,3 +1,5 @@
+this is all AI slop so far - will eventually clean up
+
 # Shortcut Sheet
 
 Close the last editor tab in PyCharm to see shortcuts grouped into six sections. The sheet fits one to three columns into the available width. It shows the first keyboard binding for each action in your active keymap and skips unassigned actions.
